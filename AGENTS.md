@@ -37,6 +37,6 @@ Browser/repository tasks do not authorise device access. Read `docs/tv-status.md
 
 On our TV, preserve the identity `w5NDRdHNPF.CleanFrame` and its author certificate. The Home-button helper in `scripts/native-home/` is not for the UE58NU7100: it still targets upstream's `nClrkHome1.FrameHome` and is guarded for the reference TV's firmware 2130.0 (Tizen 9.0). Do not run it on our TV; retargeting it is tracked in [issue #3](https://github.com/keimpyy/CleanFrame/issues/3). For an independent user's installation, generate their own identity and certificates, and update manifest checks, launch/self-filter IDs and helper targets consistently. `scripts/package.py`, `scripts/tv.py` and `scripts/native-home/` contain machine assumptions; they are not an unattended installer.
 
-Local material lives in the ignored `.local/` (fonts, certificates, SDK, `device.json`, native recovery values) and `dist/` (generated packages) folders. Never commit paid font binaries or publish a private-font widget. Public-code licensing does not replace the terms in `THIRD_PARTY_NOTICES.md`.
+Local material lives in the ignored `.local/` (fonts, certificates, SDK, `device.json`, native recovery values) and `dist/` (generated packages) folders. Never commit device identifiers or TV addresses, also not in docs or PR text. Never commit paid font binaries or publish a private-font widget. Public-code licensing does not replace the terms in `THIRD_PARTY_NOTICES.md`.
 
 Publication/visibility changes require a separate instruction.

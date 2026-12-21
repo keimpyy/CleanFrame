@@ -32,7 +32,7 @@ Netflix uses `org.tizen.netflix-app`. YouTube uses `9Ur5IzDKqV.TizenYouTube`, wi
 
 ## Command evidence
 
-The 0.6.1 installation and launch responses are command evidence, not physical observation. An earlier report of startup after Netflix was provisional. Physical checks that are still open are tracked as GitHub issues in [keimpyy/CleanFrame](https://github.com/keimpyy/CleanFrame/issues).
+The 0.6.1 installation and launch responses are command evidence, not physical observation. An earlier report of startup after Netflix was provisional. This fork does not track upstream's pending physical checks for this reference TV; see [upstream](https://github.com/nthnclrk/CleanFrame) for those. Physical checks for our UE58NU7100 are GitHub issues in this fork, starting with [#2](https://github.com/keimpyy/CleanFrame/issues/2).
 
 Browser and package checks establish source behaviour and archive contents. CPU-throttled Chromium timings are development comparisons; they are not TV benchmarks. Current browser checks are described in [testing](testing.md).
 
