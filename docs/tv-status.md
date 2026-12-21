@@ -30,9 +30,9 @@ The maintainer confirmed that the custom interface appears, opens Netflix and Yo
 
 Netflix uses `org.tizen.netflix-app`. YouTube uses `9Ur5IzDKqV.TizenYouTube`, with `com.samsung.tv.cobalt-yt` as a fallback. These IDs came from this TV's installed-app list. Other TVs must discover their own IDs.
 
-## Pending physical checks
+## Command evidence
 
-The 0.6.1 installation and launch responses are command evidence. Current rendering, fonts, expanded catalogue, Settings and remote feel still need physical observation. Also pending are native Art Mode's destination, TV settings, corrected Samsung Home escape through `com.samsung.tv.csfs`, and normal power-on after streaming or Art Mode. An earlier report of startup after Netflix was provisional.
+The 0.6.1 installation and launch responses are command evidence, not physical observation. An earlier report of startup after Netflix was provisional. This fork does not track upstream's pending physical checks for this reference TV; see [upstream](https://github.com/nthnclrk/CleanFrame) for those. Physical checks for our UE58NU7100 are GitHub issues in this fork, starting with [#2](https://github.com/keimpyy/CleanFrame/issues/2).
 
 Browser and package checks establish source behaviour and archive contents. CPU-throttled Chromium timings are development comparisons; they are not TV benchmarks. Current browser checks are described in [testing](testing.md).
 

@@ -24,7 +24,7 @@ For manual review, use `npm run dev` and open `/home/`. Use the arrow keys, Ente
 
 ## Physical TV checks
 
-Run these only under a task that includes TV testing. Announce any installation or launch first, then follow `development.md`. SDK success alone is not a visible result. Ask Nathan to confirm the normal remote behaviour and record the version, firmware, result and any open checks in `tv-status.md`.
+Run these only under a task that includes TV testing. Announce any installation or launch first, then follow `development.md`. SDK success alone is not a visible result. Ask the TV owner to confirm the normal remote behaviour. Record confirmed results with version and firmware in `tv-status.md`, and open checks as GitHub issues (for the UE58NU7100: [#2](https://github.com/keimpyy/CleanFrame/issues/2)).
 
 1. Move in both directions through each layout and Settings; check focus, response and readable labels from the sofa.
 2. Launch Netflix/YouTube, press Home to return, and check the selected app. Treat streaming apps' own Back handling separately.
@@ -32,4 +32,4 @@ Run these only under a task that includes TV testing. Announce any installation 
 4. Check saved appearance/app order/wallpaper after relaunch. Check timed rotation pauses while a panel is open or the app is hidden.
 5. Test normal power-on after a streaming app and the usual Art Mode routine only when that work is included. Preserve the native Home recovery baseline and restore it before any uninstall/identity change.
 
-The current pending results are listed at the top of `tv-status.md`. Browser CPU throttling is a development comparison, not a TV performance measurement.
+Open physical checks are GitHub issues, not part of `tv-status.md`. Browser CPU throttling is a development comparison, not a TV performance measurement.
